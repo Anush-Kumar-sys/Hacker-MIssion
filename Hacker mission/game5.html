@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Hacker Mission Simulator - Mission 05 Fake Terminal">
+
+    <title>Mission 05 | Fake Terminal</title>
+
+    <link rel="stylesheet" href="game1.css">
+
+</head>
+
+
+<body>
+
+    <!-- CYBER BACKGROUND -->
+
+    <div class="cyber-background"></div>
+
+    <div class="digital-glow"></div>
+
+
+    <main class="game-container">
+
+
+        <!-- HEADER -->
+
+        <header class="game-header">
+
+            <p class="system-label">
+                &gt; ENCRYPTED SECURITY CHANNEL
+            </p>
+
+            <h1>
+                MISSION <span>05</span>
+            </h1>
+
+            <h2>
+                FAKE TERMINAL
+            </h2>
+
+            <p class="subtitle">
+                EXECUTE THE CORRECT SIMULATION COMMAND
+            </p>
+
+        </header>
+
+
+
+        <!-- PLAYER STATUS -->
+
+        <section class="player-status">
+
+            <div class="status-box">
+
+                <span>
+                    AGENT
+                </span>
+
+                <strong id="agent-name">
+                    CHEETAH
+                </strong>
+
+            </div>
+
+
+            <div class="status-box">
+
+                <span>
+                    SCORE
+                </span>
+
+                <strong id="agent-score">
+                    0
+                </strong>
+
+            </div>
+
+
+            <div class="status-box">
+
+                <span>
+                    MISSION
+                </span>
+
+                <strong>
+                    05 / 06
+                </strong>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- TERMINAL -->
+
+        <section class="fake-terminal">
+
+            <div class="terminal-header">
+
+                <span>
+                    ●
+                </span>
+
+                <span>
+                    ●
+                </span>
+
+                <span>
+                    ●
+                </span>
+
+                <strong>
+                    SIMULATION TERMINAL
+                </strong>
+
+            </div>
+
+
+            <div
+                id="terminal-output"
+                class="terminal-output">
+
+                <p>
+                    &gt; SYSTEM BOOT...
+                </p>
+
+                <p>
+                    &gt; SECURITY SIMULATION ONLINE
+                </p>
+
+                <p>
+                    &gt; MISSION 05 INITIALIZED
+                </p>
+
+                <p class="terminal-warning">
+                    &gt; WARNING: ENTER THE CORRECT
+                    SIMULATION COMMAND
+                </p>
+
+                <p>
+                    &gt; AVAILABLE SECTOR:
+                    <span>7</span>
+                </p>
+
+                <p>
+                    &gt; TYPE COMMAND BELOW
+                </p>
+
+            </div>
+
+
+            <!-- COMMAND INPUT -->
+
+            <div class="terminal-input">
+
+                <span>
+                    agent@simulator:~$
+                </span>
+
+
+                <input
+                    type="text"
+                    id="command-input"
+                    placeholder="Enter command..."
+                    autocomplete="off"
+                >
+
+
+            </div>
+
+
+            <button
+                id="execute-button"
+                type="button">
+
+                EXECUTE COMMAND
+                <span>→</span>
+
+            </button>
+
+
+            <p id="message"></p>
+
+        </section>
+
+
+
+        <!-- COMMAND CLUES -->
+
+        <section class="challenge-card">
+
+            <div class="lock-icon">
+                💻
+            </div>
+
+
+            <h3>
+                TERMINAL PROTOCOL
+            </h3>
+
+
+            <p class="challenge-description">
+
+                Use the clues to reconstruct the
+                fictional terminal command.
+
+            </p>
+
+
+            <div class="clues">
+
+                <div class="clue">
+
+                    <b>01</b>
+
+                    <p>
+                        The command starts with
+                        <strong>unlock</strong>.
+                    </p>
+
+                </div>
+
+
+                <div class="clue">
+
+                    <b>02</b>
+
+                    <p>
+                        Use the option
+                        <strong>--sector</strong>.
+                    </p>
+
+                </div>
+
+
+                <div class="clue">
+
+                    <b>03</b>
+
+                    <p>
+                        The target sector is
+                        <strong>7</strong>.
+                    </p>
+
+                </div>
+
+
+                <div class="clue">
+
+                    <b>04</b>
+
+                    <p>
+                        Combine them into one
+                        fictional command.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- MISSION INFORMATION -->
+
+        <section class="mission-info">
+
+            <div>
+
+                <span>
+                    STATUS
+                </span>
+
+                <strong>
+                    ACTIVE
+                </strong>
+
+            </div>
+
+
+            <div>
+
+                <span>
+                    DIFFICULTY
+                </span>
+
+                <strong>
+                    HARD
+                </strong>
+
+            </div>
+
+
+            <div>
+
+                <span>
+                    XP REWARD
+                </span>
+
+                <strong>
+                    +300 XP
+                </strong>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- NAVIGATION -->
+
+        <nav class="navigation">
+
+            <button id="missions-button">
+
+                ← MISSIONS
+
+            </button>
+
+
+            <button id="hint-button">
+
+                💡 HINT
+
+            </button>
+
+
+            <button id="exit-button">
+
+                ⏻ EXIT
+
+            </button>
+
+        </nav>
+
+
+
+        <!-- FOOTER -->
+
+        <footer>
+
+            <p>
+
+                HACKER MISSION SIMULATOR
+
+                <span>
+                    •
+                </span>
+
+                MISSION 05
+
+            </p>
+
+
+            <p>
+
+                ⚠ FICTIONAL CYBERSECURITY SIMULATION
+
+            </p>
+
+        </footer>
+
+
+    </main>
+
+
+    <script src="game5.js"></script>
+
+</body>
+
+</html>

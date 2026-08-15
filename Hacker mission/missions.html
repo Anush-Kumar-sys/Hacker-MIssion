@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Hacker Mission Simulator Mission Control">
+
+    <title>Mission Control | Hacker Mission Simulator</title>
+
+    <link rel="stylesheet" href="style1.css">
+
+</head>
+
+
+<body>
+
+    <!-- =========================================
+         HACKER BACKGROUND
+    ========================================== -->
+
+    <div class="background-grid"></div>
+
+
+    <!-- =========================================
+         MAIN CONTAINER
+    ========================================== -->
+
+    <main class="main-container missions-container">
+
+
+        <!-- =====================================
+             HEADER
+        ====================================== -->
+
+        <header class="missions-header">
+
+            <div>
+
+                <p class="system-label">
+                    &gt; SECURE TRAINING NETWORK
+                </p>
+
+                <h1>
+                    MISSION
+                    <span>CONTROL</span>
+                </h1>
+
+            </div>
+
+
+            <!-- Agent -->
+
+            <div class="agent-info">
+
+                <p>
+                    AGENT
+                </p>
+
+                <h2 id="agent-name">
+                    UNKNOWN
+                </h2>
+
+            </div>
+
+        </header>
+
+
+
+        <!-- =====================================
+             PLAYER STATUS
+        ====================================== -->
+
+        <section
+            class="player-status"
+            aria-label="Player status">
+
+
+            <!-- Rank -->
+
+            <div class="status-box">
+
+                <span class="status-title">
+                    CURRENT RANK
+                </span>
+
+                <strong id="agent-rank">
+                    ROOKIE
+                </strong>
+
+            </div>
+
+
+            <!-- Score -->
+
+            <div class="status-box">
+
+                <span class="status-title">
+                    SCORE
+                </span>
+
+                <strong id="agent-score">
+                    0
+                </strong>
+
+            </div>
+
+
+            <!-- Missions -->
+
+            <div class="status-box">
+
+                <span class="status-title">
+                    MISSIONS
+                </span>
+
+                <strong id="mission-progress">
+                    0 / 6
+                </strong>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =====================================
+             MISSION SECTION
+        ====================================== -->
+
+        <section class="mission-section">
+
+
+            <!-- Section Heading -->
+
+            <div class="section-heading">
+
+                <div>
+
+                    <p class="section-label">
+                        AVAILABLE OPERATIONS
+                    </p>
+
+                    <h2>
+                        SELECT YOUR MISSION
+                    </h2>
+
+                </div>
+
+
+                <p class="mission-warning">
+                    ⚠ Complete missions in order
+                </p>
+
+            </div>
+
+
+
+            <!-- =================================
+                 MISSION GRID
+            ================================== -->
+
+            <div class="mission-grid">
+
+
+                <!-- =================================
+                     MISSION 01
+                ================================== -->
+
+                <article
+                    class="mission-card unlocked"
+                    data-mission="1">
+
+
+                    <div class="mission-number">
+                        01
+                    </div>
+
+
+                    <div class="mission-icon">
+                        🔐
+                    </div>
+
+
+                    <div class="mission-content">
+
+
+                        <p class="mission-status">
+                            ● AVAILABLE
+                        </p>
+
+
+                        <h3>
+                            PATTERN DECODER
+                        </h3>
+
+
+                        <p>
+                            Decode numerical patterns
+                            and discover the missing value.
+                        </p>
+
+
+                        <div class="mission-details">
+
+                            <span>
+                                DIFFICULTY: EASY
+                            </span>
+
+                            <span>
+                                +100 XP
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <button
+                        class="mission-button"
+                        data-mission="1">
+
+                        START
+
+                        <span>
+                            →
+                        </span>
+
+                    </button>
+
+
+                </article>
+
+
+
+                <!-- =================================
+                     MISSION 02
+                ================================== -->
+
+                <article
+                    class="mission-card locked"
+                    data-mission="2">
+
+
+                    <div class="mission-number">
+                        02
+                    </div>
+
+
+                    <div class="mission-icon">
+                        🔑
+                    </div>
+
+
+                    <div class="mission-content">
+
+
+                        <p class="mission-status">
+                            🔒 LOCKED
+                        </p>
+
+
+                        <h3>
+                            PASSWORD LOGIC
+                        </h3>
+
+
+                        <p>
+                            Use logical clues to
+                            reconstruct a fictional password.
+                        </p>
+
+
+                        <div class="mission-details">
+
+                            <span>
+                                DIFFICULTY: MEDIUM
+                            </span>
+
+                            <span>
+                                +150 XP
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <button
+                        class="mission-button"
+                        data-mission="2"
+                        disabled>
+
+                        LOCKED
+
+                        <span>
+                            🔒
+                        </span>
+
+                    </button>
+
+
+                </article>
+
+
+
+                <!-- =================================
+                     MISSION 03
+                ================================== -->
+
+                <article
+                    class="mission-card locked"
+                    data-mission="3">
+
+
+                    <div class="mission-number">
+                        03
+                    </div>
+
+
+                    <div class="mission-icon">
+                        💻
+                    </div>
+
+
+                    <div class="mission-content">
+
+
+                        <p class="mission-status">
+                            🔒 LOCKED
+                        </p>
+
+
+                        <h3>
+                            CYBER TERMINAL
+                        </h3>
+
+
+                        <p>
+                            Navigate a fictional terminal
+                            and choose the correct commands.
+                        </p>
+
+
+                        <div class="mission-details">
+
+                            <span>
+                                DIFFICULTY: MEDIUM
+                            </span>
+
+                            <span>
+                                +200 XP
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <button
+                        class="mission-button"
+                        data-mission="3"
+                        disabled>
+
+                        LOCKED
+
+                        <span>
+                            🔒
+                        </span>
+
+                    </button>
+
+
+                </article>
+
+
+
+                <!-- =================================
+                     MISSION 04
+                ================================== -->
+
+                <article
+                    class="mission-card locked"
+                    data-mission="4">
+
+
+                    <div class="mission-number">
+                        04
+                    </div>
+
+
+                    <div class="mission-icon">
+                        🧠
+                    </div>
+
+
+                    <div class="mission-content">
+
+
+                        <p class="mission-status">
+                            🔒 LOCKED
+                        </p>
+
+
+                        <h3>
+                            MEMORY PROTOCOL
+                        </h3>
+
+
+                        <p>
+                            Remember the sequence and
+                            identify the correct code.
+                        </p>
+
+
+                        <div class="mission-details">
+
+                            <span>
+                                DIFFICULTY: HARD
+                            </span>
+
+                            <span>
+                                +250 XP
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <button
+                        class="mission-button"
+                        data-mission="4"
+                        disabled>
+
+                        LOCKED
+
+                        <span>
+                            🔒
+                        </span>
+
+                    </button>
+
+
+                </article>
+
+
+
+                <!-- =================================
+                     MISSION 05
+                ================================== -->
+
+                <article
+                    class="mission-card locked"
+                    data-mission="5">
+
+
+                    <div class="mission-number">
+                        05
+                    </div>
+
+
+                    <div class="mission-icon">
+                        🛡️
+                    </div>
+
+
+                    <div class="mission-content">
+
+
+                        <p class="mission-status">
+                            🔒 LOCKED
+                        </p>
+
+
+                        <h3>
+                            SECURITY QUIZ
+                        </h3>
+
+
+                        <p>
+                            Test your cybersecurity
+                            knowledge with logical questions.
+                        </p>
+
+
+                        <div class="mission-details">
+
+                            <span>
+                                DIFFICULTY: HARD
+                            </span>
+
+                            <span>
+                                +300 XP
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <button
+                        class="mission-button"
+                        data-mission="5"
+                        disabled>
+
+                        LOCKED
+
+                        <span>
+                            🔒
+                        </span>
+
+                    </button>
+
+
+                </article>
+
+
+
+                <!-- =================================
+                     MISSION 06
+                ================================== -->
+
+                <article
+                    class="mission-card locked"
+                    data-mission="6">
+
+
+                    <div class="mission-number">
+                        06
+                    </div>
+
+
+                    <div class="mission-icon">
+                        🏆
+                    </div>
+
+
+                    <div class="mission-content">
+
+
+                        <p class="mission-status">
+                            🔒 LOCKED
+                        </p>
+
+
+                        <h3>
+                            FINAL PROTOCOL
+                        </h3>
+
+
+                        <p>
+                            Complete the ultimate cyber
+                            challenge and become an elite agent.
+                        </p>
+
+
+                        <div class="mission-details">
+
+                            <span>
+                                DIFFICULTY: EXTREME
+                            </span>
+
+                            <span>
+                                +500 XP
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <button
+                        class="mission-button"
+                        data-mission="6"
+                        disabled>
+
+                        LOCKED
+
+                        <span>
+                            🔒
+                        </span>
+
+                    </button>
+
+
+                </article>
+
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =====================================
+             NAVIGATION
+        ====================================== -->
+
+        <nav
+            class="mission-navigation"
+            aria-label="Mission navigation">
+
+
+            <button id="profile-button">
+                👤 PROFILE
+            </button>
+
+
+            <button id="leaderboard-button">
+                🏆 LEADERBOARD
+            </button>
+
+
+            <button id="logout-button">
+                ⏻ EXIT
+            </button>
+
+
+        </nav>
+
+
+
+        <!-- =====================================
+             FOOTER
+        ====================================== -->
+
+        <footer>
+
+            <p>
+
+                HACKER MISSION SIMULATOR
+
+                <span>
+                    •
+                </span>
+
+                TRAINING ENVIRONMENT
+
+            </p>
+
+
+            <p class="warning">
+
+                ⚠ FICTIONAL CYBERSECURITY SIMULATION
+
+            </p>
+
+        </footer>
+
+
+    </main>
+
+
+
+    <!-- =========================================
+         JAVASCRIPT
+    ========================================== -->
+
+    <script src="missions.js"></script>
+
+</body>
+
+</html>

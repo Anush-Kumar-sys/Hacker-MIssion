@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Hacker Mission Simulator - Mission 06 Logic Lock">
+
+    <title>Mission 06 | Logic Lock</title>
+
+    <link rel="stylesheet" href="game1.css">
+
+</head>
+
+
+<body>
+
+    <!-- CYBER BACKGROUND -->
+
+    <div class="cyber-background"></div>
+
+    <div class="digital-glow"></div>
+
+
+    <main class="game-container">
+
+
+        <!-- HEADER -->
+
+        <header class="game-header">
+
+            <p class="system-label">
+                &gt; ENCRYPTED SECURITY CHANNEL
+            </p>
+
+            <h1>
+                MISSION <span>06</span>
+            </h1>
+
+            <h2>
+                LOGIC LOCK
+            </h2>
+
+            <p class="subtitle">
+                CRACK THE FINAL SECURITY PATTERN
+            </p>
+
+        </header>
+
+
+
+        <!-- PLAYER STATUS -->
+
+        <section class="player-status">
+
+            <div class="status-box">
+
+                <span>
+                    AGENT
+                </span>
+
+                <strong id="agent-name">
+                    CHEETAH
+                </strong>
+
+            </div>
+
+
+            <div class="status-box">
+
+                <span>
+                    SCORE
+                </span>
+
+                <strong id="agent-score">
+                    0
+                </strong>
+
+            </div>
+
+
+            <div class="status-box">
+
+                <span>
+                    MISSION
+                </span>
+
+                <strong>
+                    06 / 06
+                </strong>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- SECURITY DATABASE -->
+
+        <section class="security-panel">
+
+            <div class="panel-header">
+
+                <span>
+                    🔐 LOGIC LOCK DATABASE
+                </span>
+
+                <span class="online">
+                    ● ONLINE
+                </span>
+
+            </div>
+
+
+            <div class="panel-body">
+
+                <p>
+
+                    <span>
+                        SYSTEM:
+                    </span>
+
+                    Final logic protocol activated.
+
+                </p>
+
+
+                <p>
+
+                    <span>
+                        SYSTEM:
+                    </span>
+
+                    Analyze the mathematical pattern.
+
+                </p>
+
+
+                <p>
+
+                    <span>
+                        SYSTEM:
+                    </span>
+
+                    Find the missing lock code.
+
+                </p>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- LOGIC LOCK -->
+
+        <section class="challenge-card">
+
+            <div class="lock-icon">
+                🔒
+            </div>
+
+
+            <h3>
+                LOGIC LOCK
+            </h3>
+
+
+            <p class="challenge-description">
+
+                Find the missing number to unlock
+                the final security system.
+
+            </p>
+
+
+
+            <!-- LOGIC PUZZLE -->
+
+            <div class="logic-puzzle">
+
+                <div class="logic-row">
+
+                    <span>
+                        2
+                    </span>
+
+                    <span>
+                        →
+                    </span>
+
+                    <strong>
+                        10
+                    </strong>
+
+                </div>
+
+
+                <div class="logic-row">
+
+                    <span>
+                        3
+                    </span>
+
+                    <span>
+                        →
+                    </span>
+
+                    <strong>
+                        21
+                    </strong>
+
+                </div>
+
+
+                <div class="logic-row">
+
+                    <span>
+                        4
+                    </span>
+
+                    <span>
+                        →
+                    </span>
+
+                    <strong>
+                        36
+                    </strong>
+
+                </div>
+
+
+                <div class="logic-row">
+
+                    <span>
+                        5
+                    </span>
+
+                    <span>
+                        →
+                    </span>
+
+                    <strong>
+                        ?
+                    </strong>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- CLUES -->
+
+            <div class="clues">
+
+                <div class="clue">
+
+                    <b>01</b>
+
+                    <p>
+
+                        Multiply the first number
+                        by the number after it
+                        when counting odd numbers.
+
+                    </p>
+
+                </div>
+
+
+                <div class="clue">
+
+                    <b>02</b>
+
+                    <p>
+
+                        2 × 5 =
+                        <strong>10</strong>
+
+                    </p>
+
+                </div>
+
+
+                <div class="clue">
+
+                    <b>03</b>
+
+                    <p>
+
+                        3 × 7 =
+                        <strong>21</strong>
+
+                    </p>
+
+                </div>
+
+
+                <div class="clue">
+
+                    <b>04</b>
+
+                    <p>
+
+                        4 × 9 =
+                        <strong>36</strong>
+
+                    </p>
+
+                </div>
+
+
+                <div class="clue">
+
+                    <b>05</b>
+
+                    <p>
+
+                        Therefore:
+
+                        <strong>
+                            5 × 11 = ?
+                        </strong>
+
+                    </p>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- ANSWER -->
+
+            <div class="answer-section">
+
+                <label for="logic-code">
+
+                    ENTER FINAL LOCK CODE
+
+                </label>
+
+
+                <div class="password-input">
+
+                    <span>
+                        &gt;
+                    </span>
+
+
+                    <input
+                        type="text"
+                        id="logic-code"
+                        placeholder="Enter lock code..."
+                        maxlength="2"
+                        autocomplete="off"
+                    >
+
+                </div>
+
+
+                <p id="message"></p>
+
+
+                <button
+                    type="button"
+                    id="submit-button">
+
+                    UNLOCK LOGIC LOCK
+                    <span>→</span>
+
+                </button>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- MISSION INFORMATION -->
+
+        <section class="mission-info">
+
+            <div>
+
+                <span>
+                    STATUS
+                </span>
+
+                <strong id="mission-status">
+                    ACTIVE
+                </strong>
+
+            </div>
+
+
+            <div>
+
+                <span>
+                    DIFFICULTY
+                </span>
+
+                <strong>
+                    FINAL
+                </strong>
+
+            </div>
+
+
+            <div>
+
+                <span>
+                    XP REWARD
+                </span>
+
+                <strong>
+                    +500 XP
+                </strong>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- NAVIGATION -->
+
+        <nav class="navigation">
+
+            <button id="missions-button">
+
+                ← MISSIONS
+
+            </button>
+
+
+            <button id="hint-button">
+
+                💡 HINT
+
+            </button>
+
+
+            <button id="exit-button">
+
+                ⏻ EXIT
+
+            </button>
+
+        </nav>
+
+
+
+        <!-- FOOTER -->
+
+        <footer>
+
+            <p>
+
+                HACKER MISSION SIMULATOR
+
+                <span>
+                    •
+                </span>
+
+                MISSION 06
+
+            </p>
+
+
+            <p>
+
+                ⚠ FICTIONAL CYBERSECURITY SIMULATION
+
+            </p>
+
+        </footer>
+
+
+    </main>
+
+
+    <script src="game6.js"></script>
+
+</body>
+
+</html>
